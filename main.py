@@ -45,7 +45,7 @@ def main(page: ft.Page):
     def agregar(e):
         try:
             nombre = texto_nombre.value
-            precio = float(texto_precio.value)
+            precio = int(texto_precio.value)
             stock = int(texto_stock.value)
             agregar_producto(nombre, precio, stock)
             resultado.value = "Producto agregado correctamente"

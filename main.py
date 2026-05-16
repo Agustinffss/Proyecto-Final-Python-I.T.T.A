@@ -94,7 +94,7 @@ def main(page: ft.Page):
             id_producto = int(texto_id_venta.value)
             cantidad = int(texto_cantidad.value)
             vender_producto(id_producto, cantidad)
-            resultado.value = resultado.value = vender_producto(id_producto, cantidad)
+            resultado.value = vender_producto(id_producto, cantidad)
         except ValueError:
             resultado.value = "Ingrese números válidos"
         resultado.update()
